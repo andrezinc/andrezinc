@@ -23,7 +23,7 @@ Gosto de muito de aprender construindo: combinar gatos para criar música, trans
 | <img src="https://raw.githubusercontent.com/andrezinc/AurisRealesed/main/Absorve-Visual/Assets.xcassets/AppIcon.appiconset/LOGO%20icon.jpg" width="32" height="32" align="absmiddle" alt=""> [Auris](https://github.com/andrezinc/AurisRealesed) | Descreve embalagens de absorventes a partir de uma foto, com suporte ao VoiceOver. |
 | <img src="https://raw.githubusercontent.com/andrezinc/Croma/main/BikeRotas/Assets.xcassets/AppIcon.appiconset/Logo_Oficial.png" width="32" height="32" align="absmiddle" alt=""> [Croma](https://github.com/andrezinc/Croma) | Demo para iOS que explora trajetos de bicicleta em Curitiba e mostra o perfil de elevação. |
 | <img src="https://raw.githubusercontent.com/andrezinc/CineFiles/main/CineFiles/ModelView/Assets.xcassets/AppIcon.appiconset/appicon.png" width="32" height="32" align="absmiddle" alt=""> [Cine filés](https://github.com/andrezinc/CineFiles) | Recomenda filmes com base nas suas avaliações e guarda os títulos que você quer assistir. |
-| <img src="https://raw.githubusercontent.com/andrezinc/Meowsic/main/Meowdibox/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="32" height="32" align="absmiddle" alt=""> [Meowdibox](https://github.com/andrezinc/Meowsic) | Combine gatos para criar música e experimentar diferentes misturas de sons. |
+| <img src="https://raw.githubusercontent.com/andrezinc/Meowsic/main/Meowdibox/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="32" height="32" align="absmiddle" alt=""> [Meowsic](https://github.com/andrezinc/Meowsic) | Combine gatos para criar música e experimentar diferentes misturas de sons. |
 
 <details>
 <summary><strong>Apps, jogos e web</strong></summary>
