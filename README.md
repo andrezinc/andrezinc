@@ -18,21 +18,50 @@ Gosto de muito de aprender construindo: combinar gatos para criar música, trans
 
 ## Na bancada
 
-Projetos com atualizações recentes, entre apps, comunicação entre dispositivos e web.
+| Aplicativo | O que faz |
+| --- | --- |
+| <img src="https://raw.githubusercontent.com/andrezinc/AurisRealesed/main/Absorve-Visual/Assets.xcassets/AppIcon.appiconset/LOGO%20icon.jpg" width="32" height="32" align="absmiddle" alt=""> [Auris](https://github.com/andrezinc/AurisRealesed) | Descreve embalagens de absorventes a partir de uma foto, com suporte ao VoiceOver. |
+| <img src="https://raw.githubusercontent.com/andrezinc/Croma/main/BikeRotas/Assets.xcassets/AppIcon.appiconset/Logo_Oficial.png" width="32" height="32" align="absmiddle" alt=""> [Croma](https://github.com/andrezinc/Croma) | Demo para iOS que explora trajetos de bicicleta em Curitiba e mostra o perfil de elevação. |
+| <img src="https://raw.githubusercontent.com/andrezinc/CineFiles/main/CineFiles/ModelView/Assets.xcassets/AppIcon.appiconset/appicon.png" width="32" height="32" align="absmiddle" alt=""> [Cine filés](https://github.com/andrezinc/CineFiles) | Recomenda filmes com base nas suas avaliações e guarda os títulos que você quer assistir. |
+| <img src="https://raw.githubusercontent.com/andrezinc/Meowsic/main/Meowdibox/Assets.xcassets/AppIcon.appiconset/AppIcon.png" width="32" height="32" align="absmiddle" alt=""> [Meowdibox](https://github.com/andrezinc/Meowsic) | Combine gatos para criar música e experimentar diferentes misturas de sons. |
 
-  <h3 href="https://github.com/andrezinc/AurisRealesed">Auris</h3>
-      <p>Uma foto da embalagem, mais informação para escolher. App que descreve absorventes com inteligência artificial e recursos de acessibilidade para VoiceOver.</p>
-      <p><code>Swift</code> <code>SwiftUI</code> <code>IA</code> <code>Acessibilidade</code></p>
-      <a href="https://github.com/andrezinc/AurisRealesed">Conhecer o Auris </a>
+<details>
+<summary><strong>Apps, jogos e web</strong></summary>
 
+- [Metatron](https://github.com/andrezinc/Metatron) — Usa o iPhone como controle de um placar de cinco equipes, com comunicação direta entre dispositivos Apple.
+- [HearBuddy](https://github.com/andrezinc/hearbuddy) — Projeto de conclusão de curso sobre um aplicativo de apoio à aprendizagem auditiva.
+- [Cardápio RU UTFPR](https://github.com/andrezinc/Cardapio_RU_UTFPR) — Leva o cardápio do Restaurante Universitário da UTFPR diretamente ao Telegram.
+- [GetCircules](https://github.com/andrezinc/Game_getCircule) — Jogo em C++ em que você captura círculos que giram ao redor do cursor.
+- [Wallpaper Experimental](https://github.com/andrezinc/Wallpaper-Experimental) — Papel de parede interativo que reage às ações do usuário.
+- [Temporizador](https://github.com/andrezinc/Temporizador) — Permite criar temporizadores personalizados no navegador.
+- [Site do Meowdibox](https://github.com/andrezinc/Meowdibox-Site) — Página de apresentação do jogo musical de gatos.
+- [Suporte Macre](https://github.com/andrezinc/site_macre) — Site de suporte do projeto Macre.
 
-  <h3>Metatron</h3>
-      <p>Um iPhone como controle, cinco equipes no placar. Protótipo para estudar comunicação entre dispositivos Apple sem servidor intermediário.</p>
-      <p><code>Swift</code> <code>SwiftUI</code> <code>MultipeerConnectivity</code></p>
-      <a href="https://github.com/andrezinc/Metatron">Explorar o Metatron </a>
+</details>
 
-  
+<details>
+<summary><strong>Eletrônica e sistemas embarcados</strong></summary>
 
+- [Clima Urbano UFPR](https://github.com/andrezinc/climatologia_esp32) — Monitora condições climáticas urbanas com um ESP32 para um projeto de climatologia da UFPR.
+- [Portão eletrônico](https://github.com/andrezinc/portao-eletronico) — Projeto em C++ que modela o funcionamento de um portão eletrônico.
+- [Projetos em C](https://github.com/andrezinc/Projetos_C) — Reúne programas em C e um TCC sobre uma incubadora de ovos com o microcontrolador PIC16F84.
+
+</details>
+
+<details>
+<summary><strong>Estudos e ferramentas</strong></summary>
+
+- [Caminho no Labirinto](https://github.com/andrezinc/Caminho_Labirinto) — Trabalho de Fundamentos de Programação da UTFPR sobre caminhos em um labirinto, escrito em C.
+- [Cifra de César](https://github.com/andrezinc/CifraCesar) — Implementação em Java da cifra que troca cada letra por outra a uma distância fixa no alfabeto.
+- [Estruturas de dados](https://github.com/andrezinc/EDD) — Exercícios de estruturas de dados em C++.
+- [Estudos em Java](https://github.com/andrezinc/ESTUDOS) — Repositório de estudos de programação em Java.
+- [Ferramentas](https://github.com/andrezinc/Ferramentas) — Coleção de utilitários em Java voltados à privacidade.
+- [Quizzes em Rust](https://github.com/andrezinc/quizzes_rustc) — Exercícios resolvidos com rustc para praticar conceitos como posse, empréstimo e concorrência.
+- [Simasulas](https://github.com/andrezinc/Simasulas) — Exercícios em C++ com classes para representar pessoas, departamentos e universidades.
+- [UIKit Nano 3](https://github.com/andrezinc/UiKit_Nano3) — Projeto em Swift para praticar a criação de interfaces com UIKit.
+- [vimrc](https://github.com/andrezinc/vimrc) — Configuração pessoal do editor Vim.
+
+</details>
 
 ## Minha caixa de ferramentas
 
