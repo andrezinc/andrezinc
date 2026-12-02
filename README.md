@@ -47,12 +47,6 @@ Projetos com atualizações recentes, entre apps, comunicação entre dispositiv
   <img src="https://img.shields.io/badge/Figma-15151F?style=for-the-badge&logo=figma&logoColor=B8A0FF" alt="Figma">
 </p>
 
-## Entre um commit e outro
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andrezinc&bg_color=15151f&color=b8a0ff&line=93e2be&point=f6a57f&area=true&hide_border=true&custom_title=meus%20commits%20:P" alt="Gráfico de atividade de andrezinc no GitHub" width="100%">
-</p>
-
 <details>
   <summary><strong>Linguagens e estatísticas</strong></summary>
   <p align="center">
